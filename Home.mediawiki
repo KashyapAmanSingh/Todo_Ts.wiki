@@ -1,0 +1,3 @@
+Welcome to the Todo_Ts wiki!
+
+Ts_Todo is a sleek and elegant todo list application designed to streamline your task management and enhance your productivity. With its user-friendly interface and intuitive features, Ts_Todo makes organizing your tasks a breeze. Whether you're a busy professional, a student, or just someone who loves staying organized, Ts_Todo has you covered.
